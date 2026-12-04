@@ -1,12 +1,16 @@
 # 留白 · 磁盘清理
 
+**中文** | [English](README.en.md)
+
 > 给磁盘留一点空白。一个安全、可撤销的 Windows 磁盘清理工具。
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-4F46E5)](https://github.com/wxxx31/liubai-disk-cleaner)
 [![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)](https://dotnet.microsoft.com/download/dotnet-framework)
 [![License](https://img.shields.io/badge/License-MIT-22C55E)](LICENSE)
 
-![留白首页](docs/screenshot-home.png)
+<img src="docs/demo.gif" width="880" alt="留白演示：安全推荐 → 核对 → 移入回收站 → 撤销">
+
+> 演示使用合成数据，不是真实文件；路径为 `C:\Demo\...`。
 
 ## 这是什么
 
@@ -124,6 +128,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1 -OutputPath .\li
 - 如何避免误删；
 - 如何处理链接、隐藏/系统文件、云占位和跨用户目录；
 - 如何验证撤销失败时的回退行为。
+
+## 支持
+
+如果它对你有帮助，欢迎点一个 Star，或转给正在被微信文件、下载目录和临时文件占满磁盘的朋友。
 
 ## License
 
