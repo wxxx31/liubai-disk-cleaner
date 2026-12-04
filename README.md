@@ -54,7 +54,7 @@
 
 ## 下载与运行
 
-前往 [Releases](https://github.com/wxxx31/liubai-disk-cleaner/releases/latest) 下载 `留白1.1.exe`。
+前往 [Releases](https://github.com/wxxx31/liubai-disk-cleaner/releases/latest) 下载 `liubai-1.1.exe`。
 
 - Windows 10 / 11
 - 免安装，双击运行
@@ -64,7 +64,7 @@
 命令行启动到托盘：
 
 ```powershell
-.\留白1.1.exe --tray
+.\liubai-1.1.exe --tray
 ```
 
 ## 从源码构建
@@ -72,7 +72,7 @@
 需要 Windows 和 .NET Framework 4.8（使用系统自带的 `csc.exe`，不需要 Visual Studio）：
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1 -OutputPath .\留白1.1.exe
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1 -OutputPath .\liubai-1.1.exe
 ```
 
 `Build.ps1` 会自动收集当前目录的 `*.cs`，调用：

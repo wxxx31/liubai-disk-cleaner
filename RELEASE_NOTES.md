@@ -20,8 +20,8 @@
 
 ## 下载
 
-- `留白1.1.exe`：Windows 10/11，免安装，需要 .NET Framework 4.8。
-- `留白1.1-源码.zip`：可独立构建的源码压缩包。
+- `liubai-1.1.exe`：Windows 10/11，免安装，需要 .NET Framework 4.8。
+- `liubai-1.1-source.zip`：可独立构建的源码压缩包。
 - `SHA256SUMS.txt`：下载校验值。
 
 ## 已知限制
