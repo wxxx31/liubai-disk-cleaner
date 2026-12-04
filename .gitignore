@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.pdb
+*.zip
+*.pdf
+*.user
+.vs/
+
+# Local runtime data
+settings.ini
+*.log
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+
+# Local tooling (not part of the project)
+tools/
